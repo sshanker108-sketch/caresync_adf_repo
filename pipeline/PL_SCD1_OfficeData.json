@@ -1,0 +1,30 @@
+{
+	"name": "PL_SCD1_OfficeData",
+	"properties": {
+		"activities": [
+			{
+				"name": "Execute_SCD1_Procedure",
+				"type": "SqlServerStoredProcedure",
+				"dependsOn": [],
+				"policy": {
+					"timeout": "0.12:00:00",
+					"retry": 0,
+					"retryIntervalInSeconds": 30,
+					"secureOutput": false,
+					"secureInput": false
+				},
+				"userProperties": [],
+				"typeProperties": {
+					"storedProcedureName": "[dbo].[sp_load_officedata_scd1_update_insert]"
+				},
+				"linkedServiceName": {
+					"referenceName": "AzureSqlDatabase1",
+					"type": "LinkedServiceReference"
+				}
+			}
+		],
+		"annotations": [],
+		"lastPublishTime": "2026-11-28T08:30:20Z"
+	},
+	"type": "Microsoft.DataFactory/factories/pipelines"
+}

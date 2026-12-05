@@ -1,0 +1,16 @@
+{
+	"name": "shivadfbdec",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "centralus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "f2389756-7c76-47be-ab59-1f5d66a77bd6",
+		"tenantId": "20a26aec-a0a5-49e9-871d-cd1c88a471f5"
+	}
+}
