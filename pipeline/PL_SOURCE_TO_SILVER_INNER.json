@@ -113,7 +113,7 @@
 				},
 				"userProperties": [],
 				"typeProperties": {
-					"notebookPath": "/Users/shiv@ansarijaweed503gmail.onmicrosoft.com/Bronze_To_Silver",
+					"notebookPath": "/caresync-repo/caresync_adb_repo/Bronze_to_Silver",
 					"baseParameters": {
 						"table_name": {
 							"value": "@activity('Read table Details').output.firstRow.silver_table_name\n",
