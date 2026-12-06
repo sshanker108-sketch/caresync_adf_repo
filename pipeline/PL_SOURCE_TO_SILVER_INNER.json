@@ -68,7 +68,7 @@
 				},
 				"userProperties": [],
 				"typeProperties": {
-					"notebookPath": "/Users/shiv@ansarijaweed503gmail.onmicrosoft.com/Landing_To_Bronze",
+					"notebookPath": "/caresync-repo/caresync_adb_repo/Landing_to_Bronze",
 					"baseParameters": {
 						"source_system": {
 							"value": "@activity('Read table Details').output.firstRow.source_system",
